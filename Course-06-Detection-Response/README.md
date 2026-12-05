@@ -1,16 +1,31 @@
-# Module 6: Sound the Alarm: Detection and Response
+# Course 6: Sound the Alarm — Detection and Response
 
-**Status**: ⏳ Not Started
+**Status:** ⏳ Upcoming
 
-## Key Concepts
+---
 
-- SIEM (Security Information and Event Management)
-- Incident Response Lifecycle
-- Packet Analysis
-- Intrusion Detection Systems (IDS)
+## 📁 Folder Contents
 
-## Notes
-*TBD*
+| Folder | What's Inside |
+|--------|--------------|
+| `notes/` | IR lifecycle, SIEM deep-dive, IDS/IPS, log analysis, alert triage |
+| `resources/` | Splunk training, Chronicle docs, Suricata, SANS IR resources |
+| `screenshots/` | SIEM dashboards, alert panels, Splunk/Chronicle query outputs |
+| `scripts/` | Splunk SPL queries, log analysis scripts, IR checklist |
 
-## Labs
-*TBD*
+---
+
+## 🎯 Learning Objectives
+
+- Execute the NIST and SANS incident response lifecycles
+- Write Splunk SPL queries to investigate alerts
+- Configure basic Chronicle detection rules
+- Distinguish IDS from IPS; configure Suricata rules
+- Conduct packet analysis to investigate incidents
+- Document incidents according to IR standards
+
+---
+
+## 📝 Notes
+
+→ [`notes/06-detection-response-notes.md`](notes/06-detection-response-notes.md)
