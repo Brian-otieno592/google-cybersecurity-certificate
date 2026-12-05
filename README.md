@@ -1,69 +1,36 @@
-# Google Cybersecurity Professional Certificate 📚🔐
+# Google Cybersecurity Professional Certificate 🔐
 
-**Student:** Brian Otieno
-**Program:** Google Cybersecurity Professional Certificate
-**Platform:** Coursera
+**Student:** Brian Otieno  
+**Program:** Google Cybersecurity Professional Certificate  
+**Platform:** Coursera  
 **Status:** In Progress — Course 5 of 8
 
----
-
-## 📖 About This Repository
-
-This repository documents my entire learning journey through the **Google Cybersecurity Professional Certificate**. It contains:
-
-- Detailed course notes and module write-ups
-- Lab screenshots and step-by-step walkthroughs
-- Important commands and scripts
-- Key concepts and takeaways
-- Progress tracking
-
-> This repository is also embedded as a directory inside [secure-computing](https://github.com/Brian-otieno592/secure-computing), which unifies all my cybersecurity work.
+> This repository documents the full learning journey — notes, scripts, resources, and labs —
+> for every course in the program. It is also embedded as a directory inside
+> [secure-computing](https://github.com/Brian-otieno592/secure-computing),
+> which unifies all cybersecurity work.
 
 ---
 
-## 📂 Course Progress
+## 📂 Repository Structure
 
-| Course # | Course Title | Status | Certificate |
-| :--- | :--- | :---: | :--- |
-| **Course 1** | Foundations of Cybersecurity | ✅ Completed | — |
-| **Course 2** | Play It Safe: Manage Security Risks | ✅ Completed | — |
-| **Course 3** | Connect and Protect: Networks and Network Security | ✅ Completed | [View Certificate](https://coursera.org/share/cb0685cc01319525b2725670bab5596d) |
-| **Course 4** | Tools of the Trade: Linux and SQL | ✅ Completed | [View Certificate](https://coursera.org/share/08e7b7b13d79b8ece335657bf6ca963f) |
-| **Course 5** | Assets, Threats, and Vulnerabilities | 🔄 **IN PROGRESS** | — |
-| **Course 6** | Sound the Alarm: Detection and Response | ⏳ Upcoming | — |
-| **Course 7** | Automate Cybersecurity Tasks with Python | ⏳ Upcoming | — |
-| **Course 8** | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Upcoming | — |
-
-> Courses 1 and 2 were completed before per-course certificate links were tracked here. Certificates for Courses 3 onwards are linked above.
-
----
-
-## 🛠️ Tools & Technologies Covered
-
-- **Operating Systems:** Linux (Ubuntu/Kali)
-- **Networking:** Wireshark, Nmap, tcpdump
-- **Databases:** SQL (MySQL/PostgreSQL)
-- **Programming:** Python (for cybersecurity automation)
-- **Platforms:** Virtual Machines, Google Chronicle, Splunk (basics)
-
----
-
-## 📁 Repository Structure
+Each course folder is self-contained:
 
 ```
 google-cybersecurity-certificate/
-├── Module-01-Foundations/
-├── Module-02-Risk-Management/
-├── Module-03-Networks/
-├── Module-04-Linux-SQL/
-├── Module-05-Assets-Threats-Vulnerabilities/
-├── Module-06-Detection-Response/
-├── Module-07-Python/
-├── Module-08-Capstone/
-├── notes/
-├── resources/
-├── screenshots/
-├── scripts/
+├── Course-01-Foundations/
+│   ├── notes/              ← comprehensive study notes
+│   ├── resources/          ← curated references & links
+│   ├── screenshots/        ← lab evidence & tool output
+│   ├── scripts/            ← reusable commands / scripts
+│   └── README.md
+├── Course-02-Risk-Management/
+├── Course-03-Networks/
+├── Course-04-Linux-SQL/
+├── Course-05-Assets-Threats-Vulnerabilities/
+├── Course-06-Detection-Response/
+├── Course-07-Python/
+├── Course-08-Capstone/     ← certificates added manually
 ├── progress.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
@@ -72,18 +39,71 @@ google-cybersecurity-certificate/
 
 ---
 
-## 📌 Key Commands Reference
+## 📊 Course Progress
+
+| # | Title | Status | Certificate |
+|---|-------|:------:|-------------|
+| 1 | Foundations of Cybersecurity | ✅ Complete | — |
+| 2 | Play It Safe: Manage Security Risks | ✅ Complete | — |
+| 3 | Connect and Protect: Networks & Network Security | ✅ Complete | [View](https://coursera.org/share/cb0685cc01319525b2725670bab5596d) |
+| 4 | Tools of the Trade: Linux and SQL | ✅ Complete | [View](https://coursera.org/share/08e7b7b13d79b8ece335657bf6ca963f) |
+| 5 | Assets, Threats, and Vulnerabilities | 🔄 In Progress | — |
+| 6 | Sound the Alarm: Detection and Response | ⏳ Upcoming | — |
+| 7 | Automate Cybersecurity Tasks with Python | ⏳ Upcoming | — |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Upcoming | — |
+
+> Certificates for Courses 1 & 2 were earned before per-course tracking was set up.
+
+---
+
+## 🛠️ Tools & Technologies Covered
+
+| Domain | Tools |
+|--------|-------|
+| Operating Systems | Linux (Ubuntu / Kali), Windows CLI |
+| Networking | Wireshark, tcpdump, Nmap |
+| Databases | MySQL, PostgreSQL, SQLite |
+| SIEM | Google Chronicle, Splunk |
+| IDS / IPS | Suricata, Snort |
+| Programming | Python 3 |
+| Threat Intel | MITRE ATT&CK, OWASP, NVD/CVE |
+
+---
+
+## ⚡ Quick Command Reference
 
 ```bash
-# Linux essentials
-ls -la
-grep -r "search_term" .
-sudo apt update && sudo apt upgrade
+# Network reconnaissance
+nmap -sC -sV -A <target_ip>
+nmap -p- --min-rate=1000 <target_ip>
 
-# Nmap scanning
-nmap -sV -O target_ip
-nmap -sC -sV -A target_ip
+# Packet capture
+tcpdump -i eth0 -w capture.pcap
+tcpdump -r capture.pcap 'port 80'
 
-# Network capture
-tcpdump -i eth0
+# Linux privilege checks
+id && whoami
+sudo -l
+find / -perm -4000 2>/dev/null       # SUID binaries
+
+# Log analysis
+grep -i "failed" /var/log/auth.log | tail -50
+journalctl -u ssh --since "1 hour ago"
+
+# File integrity
+sha256sum <file>
+md5sum <file>
 ```
+
+---
+
+## 📌 Key Frameworks Quick-Reference
+
+| Framework | Purpose | Core Elements |
+|-----------|---------|---------------|
+| NIST CSF | Risk management | Identify · Protect · Detect · Respond · Recover |
+| NIST RMF | Authorization lifecycle | Prepare · Categorize · Select · Implement · Assess · Authorize · Monitor |
+| MITRE ATT&CK | Adversary tactics | Tactics → Techniques → Procedures (TTPs) |
+| OWASP Top 10 | Web security | Injection · Auth failures · Cryptographic failures … |
+| SANS IR | Incident response | Prep · ID · Containment · Eradication · Recovery · Lessons |
+| CIS Controls | Security baseline | 18 controls, 3 implementation groups |
