@@ -108,3 +108,13 @@ md5sum <file>
 | OWASP Top 10 | Web security | Injection · Auth failures · Cryptographic failures … |
 | SANS IR | Incident response | Prep · ID · Containment · Eradication · Recovery · Lessons |
 | CIS Controls | Security baseline | 18 controls, 3 implementation groups |
+
+---
+
+## 🔗 Related Repositories
+
+| Repository | Purpose |
+|------------|---------|
+| [confidential-computing](https://github.com/Brian-otieno592/confidential-computing) | Practical projects, labs, and tools |
+| [google-cybersecurity-portfolio](https://github.com/Brian-otieno592/google-cybersecurity-portfolio) | Portfolio deliverables for job applications |
+| [SIEM-Simulations-Log-Analysis](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis) | Suricata / SIEM detection lab |
