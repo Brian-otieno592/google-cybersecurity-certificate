@@ -47,10 +47,10 @@ google-cybersecurity-certificate/
 | 2 | Play It Safe: Manage Security Risks | ✅ Complete | — |
 | 3 | Connect and Protect: Networks & Network Security | ✅ Complete | [View](https://coursera.org/share/cb0685cc01319525b2725670bab5596d) |
 | 4 | Tools of the Trade: Linux and SQL | ✅ Complete | [View](https://coursera.org/share/08e7b7b13d79b8ece335657bf6ca963f) |
-| 5 | Assets, Threats, and Vulnerabilities | 🔄 In Progress | — |
-| 6 | Sound the Alarm: Detection and Response | ⏳ Upcoming | — |
-| 7 | Automate Cybersecurity Tasks with Python | ⏳ Upcoming | — |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Upcoming | — |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ Complete | — |
+| 6 | Sound the Alarm: Detection and Response | ✅ Complete | — |
+| 7 | Automate Cybersecurity Tasks with Python | ✅ Complete | — |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⌛Inprogress | — |
 
 > Certificates for Courses 1 & 2 were earned before per-course tracking was set up.
 
