@@ -1,6 +1,10 @@
 # Course 7: Automate Cybersecurity Tasks with Python
 
-**Status:** ⏳ Upcoming
+**Status:** ✅ Complete
+
+
+**Certificate** [view certificate](https://www.coursera.org/account/accomplishments/verify/1BAMUDS2651J?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=pdf_header_button&utm_product=course)
+
 
 ---
 
