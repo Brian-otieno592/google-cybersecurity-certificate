@@ -1,7 +1,9 @@
 # Course 5: Assets, Threats, and Vulnerabilities
 
 **Status:** ✅ Complete
-**View Certificate**
+
+
+**Certificate** [view certificate](https://coursera.org/share/0cec3b685b77c1deec14b05f29be1396)
 
 ---
 
