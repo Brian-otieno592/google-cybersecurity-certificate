@@ -1,7 +1,9 @@
 # Course 6: Sound the Alarm — Detection and Response
 
-**Status:** ⏳ Upcoming
+**Status:** ✅ Complete
 
+
+**Certificate**[view certificate](https://coursera.org/share/665ad7a37463e2c15e5cd1122c21cb60)
 ---
 
 ## 📁 Folder Contents
