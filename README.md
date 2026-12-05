@@ -3,7 +3,8 @@
 **Student:** Brian Otieno  
 **Program:** Google Cybersecurity Professional Certificate  
 **Platform:** Coursera  
-**Status:** In Progress — Course 5 of 8
+**Status:** Course 8 ⌛In progress
+
 
 > This repository documents the full learning journey — notes, scripts, resources, and labs —
 > for every course in the program. It is also embedded as a directory inside
