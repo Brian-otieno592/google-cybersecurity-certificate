@@ -12,6 +12,7 @@
 | Regex101 (interactive tester) | https://regex101.com |
 | Python Tutor (visualiser) | https://pythontutor.com |
 | W3Schools Python | https://www.w3schools.com/python |
+| MIT open course | https://youtube.com/playlist?list=PLUl4u3cNGP62A-ynp6v6-LGBCzeH3VAQB&si=iMzvdLH2VqWbJuLG |
 
 ---
 
