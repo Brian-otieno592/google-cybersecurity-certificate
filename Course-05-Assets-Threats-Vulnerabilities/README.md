@@ -3,7 +3,7 @@
 **Status:** ✅ Complete
 
 
-**Certificate** [view certificate](https://coursera.org/share/0cec3b685b77c1deec14b05f29be1396)
+**Certificate:** [View Certificate](https://coursera.org/share/fe6a14bbba8a2e77e5002235cd251c1a)
 
 ---
 
