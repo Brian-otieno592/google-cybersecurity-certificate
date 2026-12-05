@@ -1,73 +1,46 @@
-# Module 1: Foundations of Cybersecurity
+# Course 1: Foundations of Cybersecurity
 
-**Status**: Completed ✅
-
-## 🌟 Course Overview
-This course provides an introduction to the field of cybersecurity, covering its history, core concepts, and the roles of cybersecurity professionals.
+**Status:** ✅ Complete  
+**Platform:** Coursera — Google Cybersecurity Certificate
 
 ---
 
-## 🔑 Key Concepts Learned
+## 📁 Folder Contents
 
-### 1. The CIA Triad
-The foundation of cybersecurity, used to guide security policies and identify vulnerabilities.
-- **Confidentiality**: Ensuring sensitive information is accessed only by authorized individuals.
-- **Integrity**: Ensuring data is accurate, complete, and has not been tampered with.
-- **Availability**: Ensuring information and systems are accessible when needed.
-
-### 2. Security Frameworks & Controls
-- **NIST Cybersecurity Framework (CSF)**: A voluntary framework consisting of standards, guidelines, and best practices to manage cybersecurity-related risk.
-  - *Identify, Protect, Detect, Respond, Recover*
-- **CIS Controls**: A prioritized set of actions to protect organizations and data from known cyber attack vectors.
-- **Security Controls**:
-  - **Technical**: Firewalls, encryption, authentication.
-  - **Administrative**: Policies, training, risk assessments.
-  - **Physical**: Locks, security cameras, badges.
-
-### 3. CISSP 8 Domains
-1. Security and Risk Management
-2. Asset Security
-3. Security Architecture and Engineering
-4. Communication and Network Security
-5. Identity and Access Management (IAM)
-6. Security Assessment and Testing
-7. Security Operations
-8. Software Development Security
-
-### 4. Evolution of Cybersecurity
-- **Brain Virus (1986)**: The first IBM PC compatible virus.
-- **Morris Worm (1988)**: One of the first worms distributed via the Internet; led to the creation of the first CERT.
-- **Modern Era**: Shift towards sophisticated state-sponsored attacks, ransomware, and cloud security.
-
-### 5. Cybersecurity Roles & Skills
-- **Roles**: SOC Analyst, Incident Responder, Penetration Tester, Security Engineer.
-- **Skills**: Problem-solving, attention to detail, technical proficiency (Linux, SQL, Python), and communication.
+| Folder | What's Inside |
+|--------|--------------|
+| `notes/` | Full study notes — CIA Triad, NIST CSF, CISSP domains, threat history |
+| `resources/` | Curated links — NIST publications, career guides, practice platforms |
+| `screenshots/` | Lab evidence (add your own) |
+| `scripts/` | No scripts for this course — conceptual foundation |
 
 ---
 
-## 🛠️ Tools & Programming
-- **Operating Systems**: Introduction to Linux and its importance in security.
-- **Programming**: Overview of how Python and SQL are used by analysts.
-- **Ethics**: The importance of "white hat" hacking and professional integrity.
+## 🎯 Learning Objectives
+
+- Define cybersecurity and its business importance
+- Explain the CIA Triad and how it guides security decisions
+- Identify the 8 CISSP security domains
+- Understand core security frameworks (NIST CSF, CIS Controls)
+- Recognise common threat actor types and attack categories
+- Describe entry-level cybersecurity roles and required skills
 
 ---
 
-## 📝 Important Takeaways
-- Cybersecurity is a continuous process, not a one-time setup.
-- Understanding the "why" (business impact) is as important as the "how" (technical execution).
-- Security is everyone's responsibility within an organization.
+## 📝 Key Concepts
+
+→ See [`notes/01-foundations-notes.md`](notes/01-foundations-notes.md) for the full breakdown.
+
+**Highlights:**
+- CIA Triad (Confidentiality · Integrity · Availability) is the master lens for all security decisions
+- NIST CSF five functions: Identify → Protect → Detect → Respond → Recover
+- CISSP 8 domains provide the professional vocabulary of the field
+- Threat actors range from script kiddies to nation-states; motive matters
 
 ---
 
-## 🖼️ Lab Screenshots
-![CIA Triad Analysis](../screenshots/module1-cia-triad.png)
+## 💭 Reflection
 
----
-
-## 🎓 Certificate
-![Module 1 Certificate](https://coursera-certificate-images.s3.amazonaws.com/K46CJAD5BZR1)
-
----
-
-## 💭 My Reflection
-This module built a solid foundation for my journey. Learning about the CIA triad helped me view security incidents through a structured lens, and understanding the NIST framework gave me a roadmap for how organizations manage risk. I'm excited to dive deeper into Risk Management in Module 2.
+This course built the conceptual vocabulary that everything else plugs into.
+The CIA Triad shifted how I read security incidents — every breach is a failure of C, I, or A (usually multiple).
+Understanding the NIST CSF functions as a cycle rather than a checklist was the most useful reframe.
