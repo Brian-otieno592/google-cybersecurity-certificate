@@ -1,6 +1,7 @@
 # Course 5: Assets, Threats, and Vulnerabilities
 
-**Status:** 🔄 In Progress
+**Status:** ✅ Complete
+**View Certificate**
 
 ---
 
