@@ -1,0 +1,125 @@
+# Splunk SPL Reference — Course 6
+# Google Cybersecurity Certificate
+#
+# Run these in Splunk's Search & Reporting app.
+# Adjust index names, sourcetypes, and thresholds to your environment.
+
+# ─────────────────────────────────────────────────────────────
+# AUTHENTICATION INVESTIGATION
+# ─────────────────────────────────────────────────────────────
+
+# Top 20 source IPs with failed logins (last 24h)
+index=main sourcetype=linux_secure "Failed password"
+| stats count as failures by src_ip
+| sort -failures
+| head 20
+
+# Brute force: > 10 failures from same IP in 5 min window
+index=main sourcetype=linux_secure "Failed password"
+| bin _time span=5m
+| stats count by _time, src_ip
+| where count > 10
+| sort -count
+
+# Accounts targeted in brute force
+index=main sourcetype=linux_secure "Failed password"
+| rex "for (?<username>\S+) from"
+| stats count as attempts by username
+| sort -attempts
+
+# Successful logins after multiple failures (possible successful brute force)
+index=main sourcetype=linux_secure
+| eval status=if(match(_raw,"Accepted"), "success", if(match(_raw,"Failed"), "failed", "other"))
+| stats count(eval(status="failed")) as failures, count(eval(status="success")) as successes by src_ip
+| where failures > 5 AND successes > 0
+| sort -failures
+
+# ─────────────────────────────────────────────────────────────
+# NETWORK ANOMALY DETECTION
+# ─────────────────────────────────────────────────────────────
+
+# Top destinations by bytes sent (potential exfiltration)
+index=network
+| stats sum(bytes_out) as total_bytes by dest_ip
+| eval total_MB = round(total_bytes/1024/1024, 2)
+| sort -total_bytes
+| head 20
+
+# Connections to rare external ports
+index=network dest_ip!=192.168.0.0/16 dest_ip!=10.0.0.0/8
+| stats count by dest_port
+| sort count
+| head 20
+
+# After-hours network connections
+index=network
+| eval hour=strftime(_time, "%H")
+| where hour < 7 OR hour > 20
+| stats count by src_ip, dest_ip, dest_port
+| sort -count
+
+# ─────────────────────────────────────────────────────────────
+# WEB SERVER INVESTIGATION
+# ─────────────────────────────────────────────────────────────
+
+# HTTP error rates by IP
+index=web sourcetype=access_combined
+| stats count(eval(status>=400)) as errors, count as total by clientip
+| eval error_rate=round(errors/total*100, 1)
+| where error_rate > 50 AND total > 20
+| sort -error_rate
+
+# SQL injection patterns in URL
+index=web sourcetype=access_combined
+| where match(uri, "(?i)(union|select|drop|insert|delete|'|--|;)")
+| stats count by clientip, uri
+| sort -count
+
+# Directory traversal attempts
+index=web sourcetype=access_combined
+| where match(uri, "\.\./")
+| table _time, clientip, uri, status
+
+# ─────────────────────────────────────────────────────────────
+# USER BEHAVIOUR ANALYTICS
+# ─────────────────────────────────────────────────────────────
+
+# Users with highest alert count (triage starting point)
+index=alerts
+| stats count by user
+| sort -count
+| head 20
+
+# Users accessing systems outside normal hours
+index=main sourcetype=auth action=success
+| eval hour=strftime(_time, "%H")
+| stats count by user, hour
+| where hour < 7 OR hour > 20
+
+# New user accounts created
+index=main EventCode=4720
+| table _time, SubjectUserName, TargetUserName, SubjectDomainName
+
+# Users added to privileged groups
+index=main EventCode IN (4728, 4732, 4756)
+| rex "Member: .*?Account Name:\s+(?<member>[^\n]+)"
+| rex "Group Name:\s+(?<group>[^\n]+)"
+| table _time, SubjectUserName, member, group
+
+# ─────────────────────────────────────────────────────────────
+# INCIDENT DASHBOARD QUERIES
+# ─────────────────────────────────────────────────────────────
+
+# Overall event volume (line chart for 24h)
+index=main
+| timechart span=1h count
+
+# Alert severity breakdown (pie chart)
+index=alerts
+| stats count by severity
+
+# Top 10 source IPs generating alerts
+index=alerts
+| stats count by src_ip
+| sort -count
+| head 10
