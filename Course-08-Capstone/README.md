@@ -1,6 +1,6 @@
 # Module 8: Put It All Together: Capstone
 
-**Status**: ⏳ Not Started
+**Status**: ⌛In progress
 
 ## Key Concepts
 
