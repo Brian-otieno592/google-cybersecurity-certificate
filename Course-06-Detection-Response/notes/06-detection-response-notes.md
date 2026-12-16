@@ -5,6 +5,8 @@
 ## 1. Incident Response Lifecycles
 
 ### NIST SP 800-61 (4 phases)
+
+> Rev. 2 lifecycle, as taught in the course. NIST SP 800-61 **Rev. 3** (April 2025) supersedes Rev. 2 and organizes incident response around the CSF 2.0 functions. See `Course-08-Capstone/resources/resources.md`.
 ```
 1. Preparation
        ↓
