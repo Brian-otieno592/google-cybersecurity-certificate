@@ -53,7 +53,7 @@ _Status: all 8 courses complete_
 - [x] Database filtering and aggregation
 - [x] Database security basics
 
-### Assets, Threats & Vulnerabilities (Course 5 — In Progress)
+### Assets, Threats & Vulnerabilities (Course 5)
 - [x] Asset classification and inventory
 - [x] Threat modeling (PASTA, STRIDE)
 - [x] Vulnerability scanning concepts
