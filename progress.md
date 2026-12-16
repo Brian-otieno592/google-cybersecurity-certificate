@@ -1,6 +1,6 @@
 # Progress Tracker — Google Cybersecurity Certificate
 
-_Last updated: 2025_
+_Status: all 8 courses complete_
 
 ---
 
@@ -8,14 +8,14 @@ _Last updated: 2025_
 
 | Course | Title | Status | Score | Date |
 |--------|-------|:------:|------:|------|
-| 1 | Foundations of Cybersecurity | ✅ Complete | — | 2024 |
-| 2 | Play It Safe: Manage Security Risks | ✅ Complete | — | 2024 |
-| 3 | Connect and Protect: Networks & Network Security | ✅ Complete | — | 2024 |
-| 4 | Tools of the Trade: Linux and SQL | ✅ Complete | — | 2024 |
-| 5 | Assets, Threats, and Vulnerabilities | 🔄 In Progress | — | — |
-| 6 | Sound the Alarm: Detection and Response | ⏳ Upcoming | — | — |
-| 7 | Automate Cybersecurity Tasks with Python | ⏳ Upcoming | — | — |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⏳ Upcoming | — | — |
+| 1 | Foundations of Cybersecurity | ✅ Complete | — | — |
+| 2 | Play It Safe: Manage Security Risks | ✅ Complete | — | — |
+| 3 | Connect and Protect: Networks & Network Security | ✅ Complete | — | — |
+| 4 | Tools of the Trade: Linux and SQL | ✅ Complete | — | — |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ Complete | — | — |
+| 6 | Sound the Alarm: Detection and Response | ✅ Complete | — | — |
+| 7 | Automate Cybersecurity Tasks with Python | ✅ Complete | — | — |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ✅ Complete | — | — |
 
 ---
 
@@ -54,43 +54,44 @@ _Last updated: 2025_
 - [x] Database security basics
 
 ### Assets, Threats & Vulnerabilities (Course 5 — In Progress)
-- [ ] Asset classification and inventory
-- [ ] Threat modeling (PASTA, STRIDE)
-- [ ] Vulnerability scanning concepts
-- [ ] OWASP Top 10
-- [ ] Social engineering tactics
-- [ ] Cryptography and PKI
-- [ ] Attack surface analysis
+- [x] Asset classification and inventory
+- [x] Threat modeling (PASTA, STRIDE)
+- [x] Vulnerability scanning concepts
+- [x] OWASP Top 10
+- [x] Social engineering tactics
+- [x] Cryptography and PKI
+- [x] Attack surface analysis
 
 ### Detection & Response (Course 6)
-- [ ] NIST & SANS incident response lifecycles
-- [ ] SIEM query writing (Splunk SPL, Chronicle YARA-L)
-- [ ] IDS/IPS (Suricata, Snort)
-- [ ] Log analysis workflows
-- [ ] Alert triage methodology
-- [ ] IR documentation standards
+- [x] NIST & SANS incident response lifecycles
+- [x] SIEM query writing (Splunk SPL, Chronicle YARA-L)
+- [x] IDS/IPS (Suricata, Snort)
+- [x] Log analysis workflows
+- [x] Alert triage methodology
+- [x] IR documentation standards
 
 ### Python Automation (Course 7)
-- [ ] Python data types and control flow
-- [ ] File I/O and log parsing
-- [ ] Regular expressions for pattern matching
-- [ ] Security automation scripts
-- [ ] Python error handling
-- [ ] Working with APIs in Python
+- [x] Python data types and control flow
+- [x] File I/O and log parsing
+- [x] Regular expressions for pattern matching
+- [x] Security automation scripts
+- [x] Python error handling
+- [x] Working with APIs in Python
+
+---
+
+### Career Readiness (Course 8)
+- [x] Incident escalation criteria and paths
+- [x] Stakeholder identification and communication
+- [x] Security ethics and PII handling
+- [x] Safe use of AI in security workflows; AI-specific risks
+- [x] Community engagement, résumé, and interview preparation
 
 ---
 
 ## 📅 Timeline
 
-```
-2024 Q1  ──▶  Course 1 complete
-2024 Q2  ──▶  Course 2 complete
-2024 Q3  ──▶  Course 3 complete
-2024 Q4  ──▶  Course 4 complete
-2025 Q1  ──▶  Course 5 (in progress)
-2025 Q2  ──▶  Courses 6 & 7 target
-2025 Q3  ──▶  Course 8 + full certificate
-```
+All eight courses complete. Add completion dates from the Coursera certificates.
 
 ---
 
