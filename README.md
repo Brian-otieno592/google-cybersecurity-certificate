@@ -3,7 +3,7 @@
 **Student:** Brian Otieno  
 **Program:** Google Cybersecurity Professional Certificate  
 **Platform:** Coursera  
-**Status:** Course 8 in progress
+**Status:** ✅ Complete — all 8 courses
 
 
 > This repository documents the full learning journey — notes, scripts, resources, and labs —
@@ -31,7 +31,7 @@ google-cybersecurity-certificate/
 ├── Course-05-Assets-Threats-Vulnerabilities/
 ├── Course-06-Detection-Response/
 ├── Course-07-Python/
-├── Course-08-Capstone/     ← certificates added manually
+├── Course-08-Capstone/     ← escalation, communication, AI in security, job prep
 ├── progress.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
@@ -51,7 +51,7 @@ google-cybersecurity-certificate/
 | 5 | Assets, Threats, and Vulnerabilities | ✅ Complete | — |
 | 6 | Sound the Alarm: Detection and Response | ✅ Complete | — |
 | 7 | Automate Cybersecurity Tasks with Python | ✅ Complete | — |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ⌛Inprogress | — |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | ✅ Complete | [View](https://coursera.org/share/bb4586f59bd291864980b447e5838d37) |
 
 > Certificates for Courses 1 & 2 were earned before per-course tracking was set up.
 
