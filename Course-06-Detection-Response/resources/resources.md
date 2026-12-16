@@ -6,7 +6,8 @@
 
 | Resource | URL |
 |----------|-----|
-| NIST SP 800-61 Rev 2 (IR Guide) | https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final |
+| NIST SP 800-61 Rev 3 (current, April 2025) | https://csrc.nist.gov/pubs/sp/800/61/r3/final |
+| NIST SP 800-61 Rev 2 (as taught; superseded) | https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final |
 | SANS Incident Handler's Handbook | https://www.sans.org/white-papers/33901 |
 | CISA IR Guide | https://www.cisa.gov/sites/default/files/publications/Cyber-Incident-Response.pdf |
 
